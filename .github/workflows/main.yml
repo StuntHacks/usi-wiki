@@ -16,7 +16,7 @@ jobs:
       - name: Setting up Ruby
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: '3.2.3'
+          ruby-version: '3.2.11'
 
       - name: Installing postcss
         run: |
@@ -26,10 +26,6 @@ jobs:
         run: |
           gem install uglifier mediawiki_api dotenv
 
-      # Reports whether the wiki is reachable from this runner. The wiki sits
-      # behind Cloudflare, which blocks datacenter IPs (GitHub-hosted runners
-      # included) unless the request carries the bypass header. Informational
-      # only: it never fails the job and never prints the secret itself.
       - name: Checking wiki reachability
         continue-on-error: true
         env:
