@@ -63,6 +63,12 @@
                 flood-color: #fcf400;
             }
 
+            &[data-icon="Assemblies"] {
+                fill: #6c2fee;
+                stroke: #6c2fee;
+                flood-color: #6c2fee;
+            }
+
             &:empty {
                 display: none;
             }
