@@ -152,6 +152,22 @@
         &.double-booster svg circle:first-of-type {
             display: none;
         }
+
+        &.antum-comps svg>path {
+            fill: #c54d4d;
+        }
+
+        &.penum-comps svg>path {
+            fill: #870000;
+        }
+
+        &.assemblies svg>path {
+            fill: #6c2fee;
+        }
+
+        &.assemblies-booster svg>path {
+            fill: #b692ff;
+        }
     }
 
     &[class*="shard-tier-"],
