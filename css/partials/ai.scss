@@ -26,7 +26,7 @@
 }
 
 #editform::after {
-    content: "Due to the unreliable nature of generative AI, and its tendency to produce misleading or wrong information, we do not currently allow content produced by LLMs on this wiki.\A\AThank you for your understanding." !important;
+    content: "Due to the unreliable nature of generative AI,\000020and its tendency to produce misleading or wrong information,\000020we do not currently allow content produced by LLMs on this wiki.\A\AThank you for your understanding." !important;
     border-top: 0;
     border-radius: 0 0 2px 2px;
     margin-bottom: 2rem;
